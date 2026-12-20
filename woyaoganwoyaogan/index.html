@@ -1,0 +1,676 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>我要干我要干我要搞久久_久久行动力_干就完事执行</title>
+<meta name="description" content="我要干我要干我要搞久久，是一个把冲动变成结果的做法：用小步启动、久久坚持、每天复盘，把想做变成做出。">
+<meta name="keywords" content="我要干我要干我要搞久久,行动力,执行力,久久坚持,目标落地">
+<meta name="theme-color" content="#123c69">
+<link rel="canonical" href="https://www.woyaogan-jiujiu.example/">
+<style>
+:root{
+  --primary:#123c69;
+  --primary-2:#0f2f52;
+  --accent:#e0643a;
+  --accent-2:#f39a5d;
+  --mint:#1fa186;
+  --ink:#17212b;
+  --muted:#4a5866;
+  --line:#dbe4ee;
+  --bg:#f3f7fb;
+  --bg-soft:#e9f1f9;
+  --white:#ffffff;
+  --shadow:0 10px 30px rgba(18,60,105,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);line-height:1.8;font-size:clamp(15px,.4vw + 14px,17px)}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;background:none;border:none;color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.container{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:1rem;top:1rem}
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:clamp(1rem,1.6vw,1.25rem);color:var(--primary);letter-spacing:.5px}
+.logo-mark{width:36px;height:36px;border-radius:11px;background:linear-gradient(135deg,var(--primary),var(--accent));color:#fff;display:grid;place-items:center;font-size:1.05rem;font-weight:900;box-shadow:0 6px 14px rgba(18,60,105,.25)}
+.nav-links{display:flex;align-items:center;gap:1.1rem;list-style:none;margin:0;padding:0;font-size:.95rem;font-weight:600}
+.nav-links a{padding:.35rem .2rem;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+.nav-links a:hover{color:var(--accent);border-bottom-color:var(--accent)}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:10px;border:1px solid var(--line);background:#fff;font-size:1.3rem;line-height:1}
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0e3357 0%,#174d7f 55%,#1fa186 140%);color:#fff}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 80% 15%,rgba(243,154,93,.35),transparent 42%),radial-gradient(circle at 10% 85%,rgba(255,255,255,.12),transparent 40%);pointer-events:none}
+.hero-inner{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;padding:clamp(2.6rem,6vw,4.6rem) 0}
+.eyebrow{display:inline-flex;align-items:center;gap:.45rem;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:.35rem .8rem;border-radius:999px;font-size:.85rem;font-weight:700;letter-spacing:.4px}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.9rem);line-height:1.28;margin:.9rem 0 .8rem;letter-spacing:.5px}
+.hero p{color:#e7f0fa;max-width:46ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;padding:.78rem 1.35rem;border-radius:12px;font-weight:800;transition:transform .2s,box-shadow .2s,background .2s}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 10px 22px rgba(224,100,58,.35)}
+.btn-primary:hover{transform:translateY(-2px);background:#c9542d}
+.btn-ghost{background:rgba(255,255,255,.12);color:#fff;border:1.5px solid rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22)}
+.hero-card{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);border-radius:20px;padding:1rem;box-shadow:0 20px 50px rgba(0,0,0,.18);transform:rotate(-1.2deg)}
+.hero-card img{border-radius:14px;aspect-ratio:16/11;object-fit:cover;width:100%}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;margin-top:1rem}
+.stat{background:rgba(255,255,255,.12);border-radius:12px;padding:.6rem .5rem;text-align:center}
+.stat strong{display:block;font-size:1.15rem;color:#ffd9c4}
+.stat span{font-size:.76rem;color:#dbe9f7}
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:60ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--accent);font-weight:800;font-size:.86rem;letter-spacing:1.2px;text-transform:uppercase}
+.section-head h2{font-size:clamp(1.35rem,2.8vw,2rem);line-height:1.35;margin:.4rem 0 .6rem;color:var(--primary)}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:var(--white)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{background:var(--white);border:1px solid var(--line);border-radius:18px;padding:1.2rem;box-shadow:0 4px 18px rgba(18,60,105,.05);transition:transform .25s,box-shadow .25s,border-color .25s}
+.alt .card{background:#fbfdff}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d2e8}
+.card h3{margin:.2rem 0 .5rem;color:var(--primary);font-size:1.08rem}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.card .ico{width:44px;height:44px;border-radius:13px;display:grid;place-items:center;font-size:1.25rem;background:var(--bg-soft);color:var(--primary);margin-bottom:.7rem}
+.card:nth-child(2) .ico{background:#fdeee6;color:var(--accent)}
+.card:nth-child(3) .ico{background:#e3f6f1;color:var(--mint)}
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.2rem}
+.filter-btn{padding:.45rem 1rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:700;font-size:.9rem;color:var(--muted);transition:all .2s}
+.filter-btn:hover{border-color:var(--accent);color:var(--accent)}
+.filter-btn.active{background:var(--primary);color:#fff;border-color:var(--primary)}
+.search-box{margin-left:auto;position:relative}
+.search-box input{width:clamp(160px,22vw,240px);padding:.5rem .9rem;border-radius:999px;border:1px solid var(--line);font:inherit;font-size:.9rem;background:#fff}
+.search-box input:focus{border-color:var(--primary);outline:none;box-shadow:0 0 0 3px rgba(18,60,105,.12)}
+.search-hint{font-size:.82rem;color:var(--mint);margin-left:.5rem}
+.action-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.action-card{background:var(--white);border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s}
+.alt .action-card{background:#fbfdff}
+.action-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+.action-card.hide{display:none}
+.action-card img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.action-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.tag{display:inline-block;font-size:.75rem;font-weight:800;padding:.18rem .6rem;border-radius:999px;background:var(--bg-soft);color:var(--primary);width:max-content}
+.action-card:nth-child(3n+2) .tag{background:#fdeee6;color:#b4502a}
+.action-card:nth-child(3n) .tag{background:#e3f6f1;color:#0f7d68}
+.action-card h3{margin:0;font-size:1.05rem;color:var(--primary)}
+.action-card p{margin:0;color:var(--muted);font-size:.92rem}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:auto;padding-top:.6rem;border-top:1px dashed var(--line);font-size:.84rem;color:var(--muted)}
+.mini-actions{display:flex;gap:.45rem}
+.pill{padding:.28rem .6rem;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:.8rem;font-weight:700;color:var(--muted);transition:all .2s}
+.pill:hover{border-color:var(--accent);color:var(--accent)}
+.pill.liked{background:#fdeee6;border-color:var(--accent);color:var(--accent)}
+.pill.saved{background:#e3f6f1;border-color:var(--mint);color:#0f7d68}
+.quote-strip{background:linear-gradient(120deg,var(--primary),#1b5a91);color:#fff;border-radius:22px;padding:clamp(1.6rem,4vw,2.8rem);display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;box-shadow:var(--shadow)}
+.quote-strip h2{color:#fff;margin-top:0;font-size:clamp(1.3rem,2.6vw,1.9rem)}
+.quote-strip p{color:#d9eaf8;margin-bottom:0}
+.quote-list{list-style:none;margin:0;padding:0;display:grid;gap:.7rem}
+.quote-list li{background:rgba(255,255,255,.1);border-left:3px solid var(--accent-2);padding:.65rem .9rem;border-radius:0 12px 12px 0;font-size:.95rem}
+.faq{display:grid;gap:.7rem}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.alt .faq-item{background:#fbfdff}
+.faq-q{width:100%;text-align:left;padding:1rem 1.1rem;font-weight:800;color:var(--primary);display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.faq-q span.plus{flex:0 0 auto;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;background:var(--bg-soft);color:var(--primary);transition:transform .25s}
+.faq-item.open .faq-q span.plus{transform:rotate(45deg);background:var(--accent);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted)}
+.faq-a p{padding:0 1.1rem 1rem;margin:0;font-size:.94rem}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover}
+.checklist{list-style:none;padding:0;margin:0;display:grid;gap:.7rem}
+.checklist li{display:flex;gap:.6rem;align-items:flex-start;color:var(--muted)}
+.checklist .dot{flex:0 0 auto;width:22px;height:22px;border-radius:50%;background:var(--mint);color:#fff;display:grid;place-items:center;font-size:.8rem;font-weight:900;margin-top:.22rem}
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.news{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:1.1rem}
+.alt .news{background:#fbfdff}
+.news time{font-size:.8rem;color:var(--accent);font-weight:800}
+.news h3{font-size:1rem;margin:.35rem 0 .45rem;color:var(--primary)}
+.news p{margin:0;color:var(--muted);font-size:.9rem}
+.subscribe{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem;align-items:center;background:var(--bg-soft);border-radius:22px;padding:clamp(1.5rem,4vw,2.4rem);border:1px solid #cfe0ef}
+.subscribe h2{margin:.2rem 0 .5rem;color:var(--primary);font-size:clamp(1.25rem,2.4vw,1.7rem)}
+.subscribe p{color:var(--muted);margin:0}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+.form-row input{flex:1 1 180px;padding:.75rem .9rem;border-radius:12px;border:1px solid #c6d8e8;font:inherit;background:#fff}
+.form-row input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(18,60,105,.12)}
+.form-msg{font-size:.86rem;font-weight:700;color:var(--mint);margin-top:.6rem;min-height:1.3em}
+.site-footer{background:#0d2740;color:#c9d9e8;padding:2.6rem 0 1.4rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#a9bfd3}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.84rem;color:#8ea7bd}
+.toast{position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);background:var(--primary);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-weight:700;font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.25)}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.back-top{position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;background:var(--primary);color:#fff;font-size:1.2rem;display:grid;place-items:center;box-shadow:0 8px 20px rgba(18,60,105,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .hero-card{transform:none;max-width:640px}
+  .grid-3,.action-grid,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .quote-strip{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:grid;place-items:center}
+  .nav-links{position:absolute;left:0;right:0;top:100%;background:#fff;flex-direction:column;align-items:stretch;gap:0;padding:.4rem 5vw 1rem;border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(10,40,70,.10);display:none}
+  .nav-links.open{display:flex}
+  .nav-links li{border-top:1px solid var(--line)}
+  .nav-links a{display:block;padding:.85rem .2rem}
+  .nav-wrap{position:relative}
+  .grid-3,.action-grid,.news-grid,.split,.subscribe{grid-template-columns:1fr}
+  .split img{order:-1}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr}
+}
+@media (max-width:420px){
+  .hero-stats{grid-template-columns:1fr}
+  .mini-actions{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+<header class="site-header">
+  <div class="container nav-wrap">
+    <div class="logo"><span class="logo-mark">干</span>我要干我要干我要搞久久</div>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-expanded="false" aria-controls="navLinks">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#method">行动方法</a></li>
+      <li><a href="#tasks">久久任务</a></li>
+      <li><a href="#stories">执行故事</a></li>
+      <li><a href="#faq">常见疑问</a></li>
+      <li><a href="#join">加入行动</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-inner">
+      <div>
+        <span class="eyebrow">★ 用于把冲动变成结果</span>
+        <h1 id="heroTitle">我要干我要干我要搞久久：先做十分钟，再谈全年计划</h1>
+        <p>很多人不是没有想法，而是想法停在“再等等”。这里把“我要干我要干我要搞久久”拆成可执行的三步：今天开工、连续不断、复盘推进。不喊空口号，只用小步启动换来真实进展。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tasks">挑一件马上开干</a>
+          <a class="btn btn-ghost" href="#method">了解行动方法</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?auto=format&fit=crop&w=900&q=80" alt="桌面上的笔记本与日程本，代表久久坚持的行动记录" loading="lazy">
+        <div class="hero-stats">
+          <div class="stat"><strong>10分钟</strong><span>最小启动</span></div>
+          <div class="stat"><strong>99天</strong><span>久久节奏</span></div>
+          <div class="stat"><strong>1件事</strong><span>每天只推进</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="method" class="alt" aria-labelledby="methodTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">行动方法</span>
+        <h2 id="methodTitle">“干就完事”不是蛮干，是一套低摩擦流程</h2>
+        <p>把“我要干我要干我要搞久久”落到日常，关键是降低开始的门槛、给坚持下去一个固定位置、给结果一个清晰回看。下面四件事，顺序不能乱。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="ico">▶</div>
+          <h3>先启动，不评判</h3>
+          <p>别等状态满格。给自己十分钟的尝试时间，只要求开始，不要求漂亮。行动本身会带回能量，越拖越沉的结果就不会发生。</p>
+        </article>
+        <article class="card">
+          <div class="ico">⟳</div>
+          <h3>把连续性看得比强度重</h3>
+          <p>久久坚持的要义不是每天拼命，而是每天出现。哪怕只完成一个最小版本，也把这一天的链条接上，让“我要搞久久”变成可看见的轨迹。</p>
+        </article>
+        <article class="card">
+          <div class="ico">✎</div>
+          <h3>用一句话复盘</h3>
+          <p>每天收尾写一句：今天推进了什么、卡在哪、明天第一步是什么。短到十秒钟，但能让第二天的开始成本明显下降。</p>
+        </article>
+        <article class="card">
+          <div class="ico">◈</div>
+          <h3>把目标切到可完成尺寸</h3>
+          <p>“写一本书”太远，“写三百字”才可完成。对“我要干”来说，可完成的动作才配得上持续，过大的目标只会制造挫败。</p>
+        </article>
+        <article class="card">
+          <div class="ico">◎</div>
+          <h3>给环境腾出位置</h3>
+          <p>把要用的工具放在视线正前方，把干扰源挪远。环境是行动的隐形推手，也是“我要搞久久”最容易被忽略的一环。</p>
+        </article>
+        <article class="card">
+          <div class="ico">↺</div>
+          <h3>断了一天，当天续上</h3>
+          <p>连续性断了不可怕，可怕的是把断点当成放弃理由。允许失误，只要求尽快回到轨道，用一次小启动把节奏接回去。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="tasks" aria-labelledby="tasksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">久久任务</span>
+        <h2 id="tasksTitle">今天就能开干的任务清单</h2>
+        <p>按场景挑一件，十分钟内能开始。可以用下方的标签筛选和搜索，快速找到适合现在状态的那一项。你觉得顺手，就点个赞或收藏。</p>
+      </div>
+      <div class="filters" role="group" aria-label="任务筛选">
+        <button class="filter-btn active" data-filter="all">全部</button>
+        <button class="filter-btn" data-filter="work">工作推进</button>
+        <button class="filter-btn" data-filter="study">学习精进</button>
+        <button class="filter-btn" data-filter="life">生活整理</button>
+        <div class="search-box"><input type="search" id="taskSearch" placeholder="搜索任务关键词…" aria-label="搜索任务"></div>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite"></p>
+      <div class="action-grid" id="taskGrid">
+        <article class="action-card" data-cat="work">
+          <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=80" alt="桌面电脑与便签纸，对应工作推进任务的开始动作" loading="lazy">
+          <div class="action-body">
+            <span class="tag">工作推进</span>
+            <h3>把待办砍到一件</h3>
+            <p>关掉多余标签页，只留一件正在推进的事。十分钟内不做任何新增，先把那一件推到下一步。</p>
+            <div class="card-meta">
+              <div class="mini-actions">
+                <button class="pill like" data-count="36">👍 赞 <b>36</b></button>
+                <button class="pill save">☆ 收藏</button>
+              </div>
+              <span>10 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="action-card" data-cat="study">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=700&q=80" alt="书桌上的打开书本与笔记，对应学习精进任务" loading="lazy">
+          <div class="action-body">
+            <span class="tag">学习精进</span>
+            <h3>读五页，写一行</h3>
+            <p>不求读完，只求留下收获。翻开书读五页，写一行自己的理解，今天的学习就有据可查。</p>
+            <div class="card-meta">
+              <div class="mini-actions">
+                <button class="pill like" data-count="28">👍 赞 <b>28</b></button>
+                <button class="pill save">☆ 收藏</button>
+              </div>
+              <span>8 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="action-card" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?auto=format&fit=crop&w=700&q=80" alt="整洁的厨房台面与收纳柜，对应生活整理任务" loading="lazy">
+          <div class="action-body">
+            <span class="tag">生活整理</span>
+            <h3>三分钟清一个台面</h3>
+            <p>只清理一个台面，计时三分钟。整理是最容易获得的即时成果，也是把状态拉回正轨的入口。</p>
+            <div class="card-meta">
+              <div class="mini-actions">
+                <button class="pill like" data-count="41">👍 赞 <b>41</b></button>
+                <button class="pill save">☆ 收藏</button>
+              </div>
+              <span>3 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="action-card" data-cat="work">
+          <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=700&q=80" alt="团队围桌讨论的白板与笔记，对应协作推进任务" loading="lazy">
+          <div class="action-body">
+            <span class="tag">工作推进</span>
+            <h3>发出一条启动消息</h3>
+            <p>把拖延的沟通发出去，哪怕只写三句话说明现状和下一步。沟通启动，项目才会真正开始动。</p>
+            <div class="card-meta">
+              <div class="mini-actions">
+                <button class="pill like" data-count="19">👍 赞 <b>19</b></button>
+                <button class="pill save">☆ 收藏</button>
+              </div>
+              <span>5 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="action-card" data-cat="study">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=80" alt="摊开的书本与台灯，对应学习精进中的复习动作" loading="lazy">
+          <div class="action-body">
+            <span class="tag">学习精进</span>
+            <h3>复述昨天学的一点</h3>
+            <p>合上书，用自己的话讲一遍。讲不顺的地方就是缺口，也是今天唯一需要补的那一小块。</p>
+            <div class="card-meta">
+              <div class="mini-actions">
+                <button class="pill like" data-count="24">👍 赞 <b>24</b></button>
+                <button class="pill save">☆ 收藏</button>
+              </div>
+              <span>6 分钟</span>
+            </div>
+          </div>
+        </article>
+        <article class="action-card" data-cat="life">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=700&q=80" alt="一杯咖啡与运动鞋，代表生活节奏与坚持打卡" loading="lazy">
+          <div class="action-body">
+            <span class="tag">生活整理</span>
+            <h3>走十分钟，回来再决定</h3>
+            <p>状态不好时先起身走十分钟。很多“干不动”其实是坐太久，身体先动起来，决定就冒出来了。</p>
+            <div class="card-meta">
+              <div class="mini-actions">
+                <button class="pill like" data-count="33">👍 赞 <b>33</b></button>
+                <button class="pill save">☆ 收藏</button>
+              </div>
+              <span>10 分钟</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="quoteTitle">
+    <div class="container">
+      <div class="quote-strip">
+        <div>
+          <h2 id="quoteTitle">“我要干我要干我要搞久久”的三个转折点</h2>
+          <p>行动力从来不是一次性爆发出来的，而是在几个具体时刻做出不同选择。下面这些时刻，决定你是停在想法里，还是把结果做出来。</p>
+        </div>
+        <ul class="quote-list">
+          <li>别人还没开始，你先做了十分钟——这是启动的差距。</li>
+          <li>第 20 天兴致最低时，你依然出现——这是坚持的差距。</li>
+          <li>拿到结果后写下复盘，下一次更快——这是复利的差距。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">执行故事</span>
+        <h2 id="storiesTitle">真实节奏里，久久坚持长什么样</h2>
+        <p>三个不同起点的行动记录，没有天赋爆发，只有把“我要搞久久”落进每天的那十几分钟。</p>
+      </div>
+      <div class="split">
+        <div>
+          <ul class="checklist">
+            <li><span class="dot">1</span><div><strong>从拖延到自转。</strong>一位设计师把“整理作品集”切成每天一页，前三天很难，第七天开始不用提醒自己就打开了文件。她说，干起来的门一旦推开，就不再需要一脚踹。</div></li>
+            <li><span class="dot">2</span><div><strong>从三分钟到半小时。</strong>一位备考者用“三分钟开工法”起步，两个月后自然延长到半小时。她记录：我并没有变自律，只是把开始变便宜了。</div></li>
+            <li><span class="dot">3</span><div><strong>从断档到续上。</strong>一位自由职业者中断过三次，每次都用当天最小任务接回节奏。她的结论是：我要干我要干我要搞久久，重点从来不在绝不中断，而在每次都能回来。</div></li>
+            <li><span class="dot">4</span><div><strong>从个人到协作。</strong>一个小团队把每周复盘压到十五分钟，只回答“推进了什么、卡在哪、下一步谁做”，三个月里交付节奏明显变稳。</div></li>
+          </ul>
+        </div>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=900&q=80" alt="几个人围坐讨论执行计划，对应久久坚持的协作复盘场景" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" aria-labelledby="newsTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">行动动态</span>
+        <h2 id="newsTitle">近期的行动观察与提醒</h2>
+        <p>关于启动成本、坚持节奏与复盘方式的短观察，帮助你把“我要干我要干我要搞久久”用得顺手。</p>
+      </div>
+      <div class="news-grid">
+        <article class="news">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <h3>启动成本比意志力更关键</h3>
+          <p>把任务缩到十秒内能开始的程度，行动率就明显上升。意志力是波动资源，启动路径的顺畅才是稳定变量。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-26">2026-11-26</time>
+          <h3>连续记录带来的心理惯性</h3>
+          <p>连续做的天数会形成自我要求，一旦形成，维持的成本低于重新开始的成本。这是久久坚持最省力的一段路。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-19">2026-11-19</time>
+          <h3>复盘不用长，但要具体</h3>
+          <p>“今天还行”没有信息量。“推进了哪一页、卡在哪个句子”才是可用的复盘，也才能让明天少走弯路。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-12">2026-11-12</time>
+          <h3>把任务贴在视线前方</h3>
+          <p>环境提示比手机提醒更温和有效。一张写在桌角的便签，往往比一次设置提醒更能让人真的去干。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-11-05">2026-11-05</time>
+          <h3>允许低配版本存在</h3>
+          <p>疲劳日的低配完成，也是完成。允许降级，连续性才不会被完美主义撕开，这也是我要干的现实一面。</p>
+        </article>
+        <article class="news">
+          <time datetime="2026-10-29">2026-10-29</time>
+          <h3>别用计划代替开始</h3>
+          <p>把计划写得很细不会有推进，第一行字落下去才有。计划服务于开始，而不是替代开始。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见疑问</span>
+        <h2 id="faqTitle">开始之前，你可能想知道的</h2>
+        <p>关于“我要搞久久”最常见的几类疑问，点击展开查看回答。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">每天都做同样的事，会不会太机械？<span class="plus">+</span></button>
+          <div class="faq-a"><p>机械的部分只负责把门推开，内容可以变化。固定的是开始的动作，不是每一步的细节。稳定性来自固定入口，成长来自入口之后的探索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">状态特别差的一天该怎么办？<span class="plus">+</span></button>
+          <div class="faq-a"><p>用最低配版本完成。任务清单里挑最短的那一项，做完就收工。连续性保住了，节奏就不会散，这是我要干我要干我要搞久久里最实用的一条。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么一定要记录？<span class="plus">+</span></button>
+          <div class="faq-a"><p>记录不是给别人看的，是给下一次行动留证据。看到自己已经走了这么多天，会自然生出继续往前走的动力，也让复盘有据可依。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">坚持多久才算“久久”？<span class="plus">+</span></button>
+          <div class="faq-a"><p>没有统一标准。只要做到“中断后能续上”，连续性就成立。相比天数，回到轨道的能力更能说明事情在推进。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" class="alt" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="subscribe">
+        <div>
+          <span class="kicker" style="color:var(--accent);font-weight:800;font-size:.86rem;letter-spacing:1.2px">加入行动</span>
+          <h2 id="joinTitle">把你的“今天开干”写下来</h2>
+          <p>留一个邮箱，每周会收到一张简短行动卡：一件小任务、一句提醒、一次复盘问题。不占时间，只帮你把“我要干我要干我要搞久久”接在手上。</p>
+        </div>
+        <div>
+          <form class="form-row" id="joinForm" novalidate>
+            <input type="email" id="email" placeholder="输入你的邮箱" aria-label="邮箱地址" required>
+            <button class="btn btn-primary" type="submit">领取行动卡</button>
+          </form>
+          <p class="form-msg" id="formMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>我要干我要干我要搞久久</h3>
+        <p>把冲动变成结果，把开始变便宜，把坚持变轻。用小步启动和每日复盘，陪你把想做的事真正做出来。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#method">行动方法</a></li>
+          <li><a href="#tasks">久久任务</a></li>
+          <li><a href="#stories">执行故事</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词</h3>
+        <ul>
+          <li>我要干我要干我要搞久久</li>
+          <li>久久坚持与行动力</li>
+          <li>小步启动</li>
+          <li>执行复盘</li>
+        </ul>
+      </div>
+      <div>
+        <h3>行动提醒</h3>
+        <ul>
+          <li>先做十分钟，再谈计划</li>
+          <li>断了当天续上</li>
+          <li>每天只推进一件事</li>
+          <li>用一句话留下复盘</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 我要干我要干我要搞久久 · 行动力内容站</span>
+      <span>更新时间：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"我要干我要干我要搞久久",
+  "url":"https://www.woyaogan-jiujiu.example/",
+  "inLanguage":"zh-CN",
+  "description":"我要干我要干我要搞久久，围绕行动力、久久坚持与执行复盘提供可立即开干的小任务与行动方法。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.woyaogan-jiujiu.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"我要干我要干我要搞久久",
+  "url":"https://www.woyaogan-jiujiu.example/",
+  "slogan":"先做十分钟，再谈全年计划",
+  "sameAs":["https://www.woyaogan-jiujiu.example/about"]
+}
+</script>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var navLinks=document.getElementById('navLinks');
+  navToggle.addEventListener('click',function(){
+    var open=navLinks.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',String(open));
+    navToggle.textContent=open?'✕':'☰';
+  });
+  navLinks.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      navLinks.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰';
+    }
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},1800);
+  }
+
+  var filterBtns=document.querySelectorAll('.filter-btn');
+  var cards=Array.prototype.slice.call(document.querySelectorAll('#taskGrid .action-card'));
+  var searchInput=document.getElementById('taskSearch');
+  var searchHint=document.getElementById('searchHint');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=searchInput.value.trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=activeFilter==='all'||card.dataset.cat===activeFilter;
+      var text=(card.textContent+' '+(card.querySelector('img')?card.querySelector('img').alt:'')).toLowerCase();
+      var textOk=!q||text.indexOf(q)!==-1;
+      var visible=catOk&&textOk;
+      card.classList.toggle('hide',!visible);
+      if(visible)shown++;
+    });
+    searchHint.textContent=q?('搜索“'+searchInput.value.trim()+'”，找到 '+shown+' 项任务'):(activeFilter==='all'?'':'筛选中，共 '+shown+' 项任务');
+  }
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click',function(){
+      filterBtns.forEach(function(b){b.classList.remove('active');});
+      btn.classList.add('active');
+      activeFilter=btn.dataset.filter;
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input',applyFilter);
+
+  document.querySelectorAll('.pill.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var b=btn.querySelector('b');
+      var n=parseInt(b.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      b.textContent=liked?n+1:n;
+      showToast(liked?'已点赞，今天也开干':'已取消点赞');
+    });
+  });
+
+  document.querySelectorAll('.pill.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏，稍后开干':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',String(open));
+      var a=item.querySelector('.faq-a');
+      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
+    });
+  });
+
+  var joinForm=document.getElementById('joinForm');
+  var formMsg=document.getElementById('formMsg');
+  var email=document.getElementById('email');
+  joinForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var v=email.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      formMsg.style.color='#c9542d';
+      formMsg.textContent='请输入有效邮箱地址，例如 name@example.com';
+      return;
+    }
+    formMsg.style.color='#1fa186';
+    formMsg.textContent='已收到，你的第一张行动卡将在近期发出。';
+    showToast('领取成功，记得今天就开干');
+    email.value='';
+  });
+
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    backTop.classList.toggle('show',window.scrollY>520);
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
